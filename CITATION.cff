@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this skill or CLI toolkit in your research workflow, please cite it as below."
+type: software
+title: "Scientific Figure Pro: Unified 4-Regime x 6-Channel Scientific Figure Engineering Standard and Zero-Rework Compiler Workflow"
+version: "1.3.0"
+date-released: "2026-12-10"
+license: MIT
+repository-code: "https://github.com/chengqing198-lang/scientific-figure-pro"
+url: "https://github.com/chengqing198-lang/scientific-figure-pro"
+abstract: "Unified 4-regime (arch, map, chart, composite) x 6-channel print-scale scientific figure engineering standard and closed-loop scene-graph audit workflow paired with research-guardrails."
+authors:
+  - family-names: "Wang"
+    given-names: "Chenchen"
+    orcid: "https://orcid.org/0009-0005-4884-3861"
+    affiliation: "Xishuangbanna Tropical Botanical Garden, Chinese Academy of Sciences; University of Chinese Academy of Sciences"
+keywords:
+  - scientific-visualization
+  - publication-figures
+  - cartography
+  - matplotlib
+  - oklch
+  - scene-graph-audit
+  - agent-skill
